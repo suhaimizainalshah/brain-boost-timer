@@ -144,4 +144,5 @@ Your recent and most-used timers appear as buttons on the big screen and in the 
 - **Trying it locally:** in `chrome://extensions`, switch on Developer mode, choose **Load unpacked**, and pick the `extension` folder.
 
 ## Licence
-All rights reserved until a licence is added.
+
+MIT — see [LICENSE](LICENSE).

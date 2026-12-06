@@ -145,4 +145,4 @@ Your recent and most-used timers appear as buttons on the big screen and in the 
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE).
+CC BY-NC 4.0 — see [LICENSE](LICENSE). You are free to share and adapt this project for non-commercial purposes, provided you give appropriate credit.
